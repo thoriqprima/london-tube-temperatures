@@ -56,6 +56,6 @@ To run it yourself, install R with the `tidyverse` and `rmarkdown` packages, the
 
 **Data:** Transport for London, [London Underground average monthly temperatures](https://data.london.gov.uk/dataset/london-underground-average-monthly-temperatures-epr8d), London Datastore. Contains public sector information licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
 
-**AI:** Claude, an AI assistant, wrote the code and drafted the text under my direction. I reviewed the results and decided the recommendation.
+**AI:** I built this project with Claude, an AI assistant. I directed the work, reviewed the results and made the final recommendation.
 
 **Licence:** MIT for the code and text. The data keeps its own licence.
